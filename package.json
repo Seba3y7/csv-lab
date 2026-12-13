@@ -1,0 +1,11 @@
+{
+  "name": "csv-lab",
+  "version": "1.0.0",
+  "description": "Profile a CSV file from the terminal and write a cleaned copy",
+  "bin": {
+    "csv-lab": "bin/csv-lab.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
